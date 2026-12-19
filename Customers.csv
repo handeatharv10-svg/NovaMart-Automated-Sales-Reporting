@@ -1,0 +1,10 @@
+
+CustomerID,CustomerName,Email,City,Region
+C001,Alice Smith,alice@email.com,Pune,West
+C002,Bob Johnson,bob@email.com,Mumbai,West
+C003,Charlie Brown,charlie@email.com,Delhi,North
+C004,Diana Prince,diana@email.com,Bangalore,South
+C005,Ethan Hunt,ethan@email.com,Chennai,South
+C006,Fiona Green,fiona@email.com,Hyderabad,South
+C007,George King,george@email.com,Kolkata,East
+C008,Hannah Lee,hannah@email.com,Jaipur,North

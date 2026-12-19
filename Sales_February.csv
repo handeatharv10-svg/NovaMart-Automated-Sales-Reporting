@@ -1,0 +1,7 @@
+
+SaleID,SaleDate,ProductID,Quantity,SalesRegion
+S006,2026-02-03,P106,2,North
+S007,2026-02-07,P107,4,West
+S008,2026-02-11,P108,3,South
+S009,2026-02-19,P109,2,East
+S010,2026-02-26,P110,8,West

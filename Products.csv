@@ -1,0 +1,12 @@
+
+ProductID,ProductName,Brand,Category,StandardPrice
+P101,Wireless Mouse,Logitech,Electronics,120
+P102,Smartphone,Samsung,Electronics,799
+P103,Notebook,Classmate,Stationery,50
+P104,Office Chair,Green Soul,Furniture,450
+P105,Water Bottle,Milton,Accessories,75
+P106,Laptop,HP,Electronics,1200
+P107,Keyboard,Logitech,Electronics,300
+P108,Desk Lamp,Philips,Home Decor,250
+P109,Backpack,Wildcraft,Bags,500
+P110,Pen Set,Cello,Stationery,40
